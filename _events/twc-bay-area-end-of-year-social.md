@@ -10,7 +10,7 @@ image: /assets/img/bayarea-eoy-social-2026.jpg
 
 2026 is coming to a close! Join TWC Bay Area for the last social of the year and enjoy an evening of activities, food, drinks, music, and good company with your fellow tech workers.
 
-Whether you are a long-term organizer with us or getting to know us for the very first time, we’re excited to have you.
+Whether you are a long-term organizer with us or getting to know us for the very first time, we’re excited to have you. **(NOTE: We have reserved the back patio, there is some rain in the forecast earlier in the day 🌦️. We are expecting clear but a bit chilly)**
 
 📆 Thursday, December 3rd\
 ⏰ 6:00-8:00 PM\
