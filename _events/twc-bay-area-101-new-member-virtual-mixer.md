@@ -6,8 +6,6 @@ locations:
 time_zones:
   - US/Pacific
 ---
-*Note: The exact timing for this event is still being finalized. If we move the time, we'll update this event and email everyone who registered.*
-
 Come learn the basics about TWC Bay Area, a bit about our history and current focus areas, and how you can get involved! Also a chance to meet and connect with some other new (or newer) members. This will be a virtual event held on Zoom.
 
 📆 Monday, December 7th\
