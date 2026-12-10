@@ -62,14 +62,14 @@ export const render = async ({
   collections: { events: globalEvents },
   berlin_events,
   nl_events,
-  ical_events,
+  ical_global_events,
 }: Data) => {
   // todo(maximsmol): deduplicate with landing
   const events = parseDatesAndSort([
     ...globalEvents.map(({ data, url }) => ({ ...data, url })),
     ...(berlin_events ?? []),
     ...(nl_events ?? []),
-    ...(ical_events ?? []).map((x) => x.data),
+    ...(ical_global_events ?? []).map((x) => x.data),
   ]).map((x) => {
     const tzs = "time_zones" in x ? x.time_zones : x.timeszones;
 

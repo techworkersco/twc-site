@@ -14,7 +14,7 @@ export const render = async ({
   collections: { events: globalEvents, blog },
   berlin_events,
   nl_events,
-  ical_events,
+  ical_global_events,
   site: { timeZone },
 }: Data & { site: Site }) => {
   const heroIcons = [
@@ -48,7 +48,7 @@ export const render = async ({
     ...globalEvents.map(({ data, url }) => ({ ...data, url })),
     ...(berlin_events ?? []),
     ...(nl_events ?? []),
-    ...(ical_events ?? []).map((x) => x.data),
+    ...(ical_global_events ?? []).map((x) => x.data),
   ]);
 
   const renderTs = Temporal.Now.instant();

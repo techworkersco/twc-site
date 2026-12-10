@@ -1,5 +1,5 @@
 import { pathToFileURL } from "node:url";
-
+import { readFileSync } from 'node:fs';
 import { feedPlugin } from "@11ty/eleventy-plugin-rss";
 import * as mdx from "@mdx-js/mdx";
 import { toHtml } from "hast-util-to-html";
@@ -253,10 +253,10 @@ export default async (cfg) => {
   cfg.addTemplateFormats("mdx");
 
   const fetchCalendar = async () => {
-    for (const [calendarName, shareKey] of Object.entries({
-      ical_events: "EHFzzZQXSQoS3f5w",
-      portland_events: "P7FzxHGbFoMPCSPE",
-    })) {
+    // read calendarName and Nextcloud calendar keys from file. Load Nextcloud calendar events using ical library.
+    const calendarKeysJson = readFileSync('./calendar_keys.json', 'utf8');
+    const calendarKeys = JSON.parse(calendarKeysJson);
+    for (const [calendarName, shareKey] of Object.entries(calendarKeys)) {
       const data = await ical.fromURL(
         `https://dev.techworkerscoalition.org/nextcloud/remote.php/dav/public-calendars/${shareKey}/?export`,
       );

@@ -32,7 +32,7 @@ Upcoming meetings and events are listed below and on the <a href="https://dev.te
 
 {(() => {
 // todo(maximsmol): deduplicate with events.11ty.tsx
-const events = parseDatesAndSort(props.portland_events.map(x => x.data)).map((x) => {
+const events = parseDatesAndSort(props.ical_portland_events.map(x => x.data)).map((x) => {
 const tzs = "time_zones" in x ? x.time_zones : x.timeszones;
 
 if (tzs.length === 0) throw new Error("No time zone specified");

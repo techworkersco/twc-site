@@ -1,6 +1,6 @@
 ---
 pagination:
-  data: portland_events
+  data: ical_portland_events
   size: 1
   alias: event
 permalink: "{{ event.url }}"
