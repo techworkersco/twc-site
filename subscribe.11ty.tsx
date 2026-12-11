@@ -232,6 +232,156 @@ export const render = ({ chapters }: Data) => {
           </label>
         </div>
 
+        <fieldset id="outreach-details">
+          <legend>
+            <strong>Request a 1-on-1 with Tech Workers Coalition</strong>
+          </legend>
+          <div class="column" style="gap: var(--space-s);">
+            <p>
+              Tell us how to reach you and what you're interested in, and we'll
+              get in touch to schedule a 1-on-1 chat. We'll use the email
+              address you entered above unless you tell us otherwise.
+            </p>
+
+            <div class="row">
+              <div class="column">
+                <label for="phone">
+                  <strong>Phone number</strong> (optional):
+                </label>
+                <input
+                  id="phone"
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="+1 555 555 5555"
+                />
+              </div>
+              <div class="column">
+                <label for="Contact_Preference">
+                  <strong>How do you prefer to be contacted?</strong>{" "}
+                  (optional):
+                </label>
+                <select id="Contact_Preference" name="Contact_Preference">
+                  <option value="Email">Email</option>
+                  <option value="Phone">Phone</option>
+                  <option value="TWC Slack">TWC Slack</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset>
+              <legend>
+                <strong>How would you like to get involved?</strong> (optional):
+              </legend>
+              <div class="column">
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Local chapter - support local community or start new chapter"
+                    style="margin-right: 8px;"
+                  />
+                  Local chapter - support local community or start new chapter
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Finance - fundraising and managing budget"
+                    style="margin-right: 8px;"
+                  />
+                  Finance - fundraising and managing budget
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Infrastructure - website and automations"
+                    style="margin-right: 8px;"
+                  />
+                  Infrastructure - website and automations
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Onboarding - onboarding &amp; retention"
+                    style="margin-right: 8px;"
+                  />
+                  Onboarding - onboarding &amp; retention
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Trainings/Digital Events - organizing training &amp; political education"
+                    style="margin-right: 8px;"
+                  />
+                  Trainings/Digital Events - organizing training &amp; political
+                  education
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Comms - social media and newsletter and blog"
+                    style="margin-right: 8px;"
+                  />
+                  Comms - social media and newsletter and blog
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Building community - hosting virtual events &amp; ways to socialize"
+                    style="margin-right: 8px;"
+                  />
+                  Building community - hosting virtual events &amp; ways to
+                  socialize
+                </label>
+                <label>
+                  <input
+                    type="checkbox"
+                    name="Involved_Preference[]"
+                    value="Something else - let us know in the questions box!"
+                    style="margin-right: 8px;"
+                  />
+                  Something else - let us know in the questions box!
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="column">
+              <label for="past-experience">
+                <strong>
+                  What labor or political organizing experience do you have, if
+                  any?
+                </strong>{" "}
+                (optional):
+              </label>
+              <textarea
+                id="past-experience"
+                maxlength="2000"
+                name="past-experience"
+              />
+            </div>
+
+            <div class="column">
+              <label for="further-questions">
+                <strong>
+                  What questions do you have about Tech Workers Coalition?
+                </strong>{" "}
+                (optional):
+              </label>
+              <textarea
+                id="further-questions"
+                maxlength="2000"
+                name="further-questions"
+              />
+            </div>
+          </div>
+        </fieldset>
+
         <input type="submit" value="Submit" />
       </form>
       <p>
@@ -240,6 +390,7 @@ export const render = ({ chapters }: Data) => {
           our <a href="/data-policy">data transparency policy</a>.
         </em>
       </p>
+      <script src="/assets/js/subscribe.js" defer></script>
     </main>
   );
 };
