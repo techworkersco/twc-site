@@ -26,7 +26,7 @@ export const render = ({ chapters }: Data) => {
       </p>
 
       <form
-        name="signup-global"
+        name="signup-global-extended"
         method="POST"
         data-netlify="true"
         action="/welcome"
